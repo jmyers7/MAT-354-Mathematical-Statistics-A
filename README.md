@@ -13,7 +13,7 @@
 Class Number/Date | Topics | Suggested problems | Other information
 | :-: | :- | :- | :- |
 | Class 41: <br> Wed 12-09 | | | Final exam <br> 2-4pm <br> Shineman 130
-| Class 40: <br> Fri 12-04 | 
+| Class 40: <br> Fri 12-04 | 5.6 Normal distributions | 5.6: 1, 2, 5, 6, 7, 13, 14
 | Class 39: <br> Wed 12-02 | 5.6 Normal distributions | 5.6: 1, 2, 5, 6, 7, 13, 14
 | Class 38: <br> Mon 11-30 | 5.5 The negative binomial distributions | 5.5: 2-4, 6 
 | Class 37: <br> Fri 11-19 | 5.3 Hypergeometric distributions <br> 5.4: Poisson distributions | 5.3: 2-5 <br> 5.4: 2, 3, 6, 7
